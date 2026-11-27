@@ -19,7 +19,7 @@
 
 <div align="center">
 <a href="https://github.com/heurica-labs/anvil">
-<img src="https://raw.githubusercontent.com/heurica-labs/anvil/refs/heads/main/docs/images/anvil-diff.webp" width="760" alt="Anvil showing a finished task: the prompt, the verified result and the exact diff in the Git pane">
+<img src="https://raw.githubusercontent.com/heurica-labs/.github/refs/heads/main/assets/anvil-diff.webp" width="760" alt="Anvil showing a finished task: the prompt, the verified result and the exact diff in the Git pane">
 </a>
 </div>
 
