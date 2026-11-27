@@ -14,7 +14,7 @@
 
 | Project | What it is |
 | --- | --- |
-| [**Anvil**](https://github.com/heurica-labs/Anvil) | A native macOS coding agent that works with almost any model. Review every diff, undo any request, run in parallel. |
+| [**Anvil**](https://github.com/heurica-labs/Anvil) | The coding agent that gets there first. 5x faster and 12x cheaper than opencode on the same model, with every diff yours to review. |
 
 ## Principles
 
